@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZetlDealz – Die besten Deals</title>
+  <meta name="description" content="ZetlDealz – Entdecke die heißesten Deals, Rabatte und Angebote täglich frisch kuratiert." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">ZetlDealz</a>
+      <ul class="nav__links">
+        <li><a href="#deals">Deals</a></li>
+        <li><a href="#kategorien">Kategorien</a></li>
+        <li><a href="#hot">Hot &amp; Trending</a></li>
+        <li><a href="#newsletter">Newsletter</a></li>
+      </ul>
+      <a href="#deals" class="nav__cta">Deals entdecken</a>
+      <button class="nav__burger" id="navBurger" aria-label="Menü öffnen">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#deals">Deals</a></li>
+      <li><a href="#kategorien">Kategorien</a></li>
+      <li><a href="#hot">Hot &amp; Trending</a></li>
+      <li><a href="#newsletter">Newsletter</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__content">
+      <div class="hero__eyebrow reveal">Täglich neu kuratiert</div>
+      <h1 class="hero__title reveal">Die besten<br /><span class="gradient-text">Deals</span><br />für dich.</h1>
+      <p class="hero__subtitle reveal">Kein Suchen mehr. ZetlDealz bringt dir die heißesten Angebote aus Tech, Mode, Reisen und mehr – direkt auf einen Blick.</p>
+      <div class="hero__actions reveal">
+        <a href="#deals" class="btn btn--primary">Jetzt Deals entdecken</a>
+        <a href="#newsletter" class="btn btn--ghost">Newsletter abonnieren</a>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Stats Bar -->
+  <section class="stats reveal">
+    <div class="stats__inner">
+      <div class="stat">
+        <span class="stat__number" data-target="1200">0</span>+
+        <span class="stat__label">Deals täglich</span>
+      </div>
+      <div class="stat__divider"></div>
+      <div class="stat">
+        <span class="stat__number" data-target="85">0</span>%
+        <span class="stat__label">Zufriedene Nutzer</span>
+      </div>
+      <div class="stat__divider"></div>
+      <div class="stat">
+        <span class="stat__number" data-target="340">0</span>+
+        <span class="stat__label">Partner-Shops</span>
+      </div>
+      <div class="stat__divider"></div>
+      <div class="stat">
+        <span class="stat__number" data-target="50">0</span>€
+        <span class="stat__label">Ø Ersparnis/Monat</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Deal (Hero Deal) -->
+  <section class="featured-deal reveal" id="hot">
+    <div class="featured-deal__inner">
+      <div class="featured-deal__badge">🔥 Deal des Tages</div>
+      <div class="featured-deal__content">
+        <div class="featured-deal__text">
+          <div class="featured-deal__tag">Tech</div>
+          <h2 class="featured-deal__title">Apple AirPods Pro (2. Gen)</h2>
+          <p class="featured-deal__desc">Aktives Noise Cancelling. Adaptiver Transparenzmodus. Personalisiertes räumliches Audio. Jetzt zum Bestpreis.</p>
+          <div class="featured-deal__pricing">
+            <span class="price--old">279 €</span>
+            <span class="price--new">189 €</span>
+            <span class="discount-badge">–32%</span>
+          </div>
+          <div class="featured-deal__timer">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Noch <strong id="countdown">04:32:17</strong> verfügbar
+          </div>
+          <a href="#" class="btn btn--primary">Zum Deal →</a>
+        </div>
+        <div class="featured-deal__visual">
+          <div class="product-showcase">
+            <div class="product-glow"></div>
+            <div class="product-icon">🎧</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kategorien -->
+  <section class="kategorien" id="kategorien">
+    <div class="section-header reveal">
+      <div class="section-eyebrow">Alle Bereiche</div>
+      <h2 class="section-title">Kategorien</h2>
+      <p class="section-subtitle">Von Tech bis Reisen – entdecke Deals in deiner Lieblingskategorie.</p>
+    </div>
+    <div class="kategorien__grid">
+      <a href="#" class="kat-card reveal" style="--delay:0.0s">
+        <div class="kat-card__icon">💻</div>
+        <div class="kat-card__name">Tech &amp; Elektronik</div>
+        <div class="kat-card__count">243 Deals</div>
+      </a>
+      <a href="#" class="kat-card reveal" style="--delay:0.1s">
+        <div class="kat-card__icon">👗</div>
+        <div class="kat-card__name">Mode &amp; Lifestyle</div>
+        <div class="kat-card__count">187 Deals</div>
+      </a>
+      <a href="#" class="kat-card reveal" style="--delay:0.2s">
+        <div class="kat-card__icon">🏠</div>
+        <div class="kat-card__name">Wohnen &amp; Garten</div>
+        <div class="kat-card__count">156 Deals</div>
+      </a>
+      <a href="#" class="kat-card reveal" style="--delay:0.3s">
+        <div class="kat-card__icon">✈️</div>
+        <div class="kat-card__name">Reisen</div>
+        <div class="kat-card__count">98 Deals</div>
+      </a>
+      <a href="#" class="kat-card reveal" style="--delay:0.4s">
+        <div class="kat-card__icon">🍕</div>
+        <div class="kat-card__name">Food &amp; Drinks</div>
+        <div class="kat-card__count">134 Deals</div>
+      </a>
+      <a href="#" class="kat-card reveal" style="--delay:0.5s">
+        <div class="kat-card__icon">🎮</div>
+        <div class="kat-card__name">Gaming</div>
+        <div class="kat-card__count">211 Deals</div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Deals Grid -->
+  <section class="deals-section" id="deals">
+    <div class="section-header reveal">
+      <div class="section-eyebrow">Frisch reingekommen</div>
+      <h2 class="section-title">Aktuelle Top-Deals</h2>
+      <p class="section-subtitle">Handverlesen. Täglich aktualisiert. Nie wieder einen Deal verpassen.</p>
+    </div>
+
+    <div class="deals-filter reveal">
+      <button class="filter-btn active" data-filter="all">Alle</button>
+      <button class="filter-btn" data-filter="tech">Tech</button>
+      <button class="filter-btn" data-filter="mode">Mode</button>
+      <button class="filter-btn" data-filter="reisen">Reisen</button>
+      <button class="filter-btn" data-filter="gaming">Gaming</button>
+    </div>
+
+    <div class="deals-grid" id="dealsGrid">
+
+      <article class="deal-card reveal" data-category="tech" style="--delay:0.0s">
+        <div class="deal-card__badge deal-card__badge--hot">Hot</div>
+        <div class="deal-card__image">
+          <span class="deal-card__emoji">📱</span>
+        </div>
+        <div class="deal-card__body">
+          <div class="deal-card__tag">Tech</div>
+          <h3 class="deal-card__title">Samsung Galaxy S24</h3>
+          <p class="deal-card__desc">256 GB, Phantom Black – das Flaggschiff mit KI-Features</p>
+          <div class="deal-card__pricing">
+            <span class="price--old">999 €</span>
+            <span class="price--new">749 €</span>
+            <span class="discount-badge">–25%</span>
+          </div>
+          <a href="#" class="btn btn--card">Zum Angebot →</a>
+        </div>
+      </article>
+
+      <article class="deal-card reveal" data-category="gaming" style="--delay:0.1s">
+        <div class="deal-card__image">
+          <span class="deal-card__emoji">🎮</span>
+        </div>
+        <div class="deal-card__body">
+          <div class="deal-card__tag">Gaming</div>
+          <h3 class="deal-card__title">PlayStation 5 Bundle</h3>
+          <p class="deal-card__desc">PS5 Disc Edition + Spider-Man 2 + 12 Monate PS Plus</p>
+          <div class="deal-card__pricing">
+            <span class="price--old">649 €</span>
+            <span class="price--new">499 €</span>
+            <span class="discount-badge">–23%</span>
+          </div>
+          <a href="#" class="btn btn--card">Zum Angebot →</a>
+        </div>
+      </article>
+
+      <article class="deal-card reveal" data-category="reisen" style="--delay:0.2s">
+        <div class="deal-card__badge deal-card__badge--new">Neu</div>
+        <div class="deal-card__image">
+          <span class="deal-card__emoji">✈️</span>
+        </div>
+        <div class="deal-card__body">
+          <div class="deal-card__tag">Reisen</div>
+          <h3 class="deal-card__title">Mallorca Flug + Hotel</h3>
+          <p class="deal-card__desc">7 Nächte All-Inclusive, Abflug München, Juli 2025</p>
+          <div class="deal-card__pricing">
+            <span class="price--old">1.299 €</span>
+            <span class="price--new">799 €</span>
+            <span class="discount-badge">–38%</span>
+          </div>
+          <a href="#" class="btn btn--card">Zum Angebot →</a>
+        </div>
+      </article>
+
+      <article class="deal-card reveal" data-category="tech" style="--delay:0.3s">
+        <div class="deal-card__image">
+          <span class="deal-card__emoji">⌚</span>
+        </div>
+        <div class="deal-card__body">
+          <div class="deal-card__tag">Tech</div>
+          <h3 class="deal-card__title">Apple Watch Series 9</h3>
+          <p class="deal-card__desc">GPS, 45mm, Aluminium – Gesundheit neu definiert</p>
+          <div class="deal-card__pricing">
+            <span class="price--old">449 €</span>
+            <span class="price--new">329 €</span>
+            <span class="discount-badge">–27%</span>
+          </div>
+          <a href="#" class="btn btn--card">Zum Angebot →</a>
+        </div>
+      </article>
+
+      <article class="deal-card reveal" data-category="mode" style="--delay:0.4s">
+        <div class="deal-card__image">
+          <span class="deal-card__emoji">👟</span>
+        </div>
+        <div class="deal-card__body">
+          <div class="deal-card__tag">Mode</div>
+          <h3 class="deal-card__title">Nike Air Max 270</h3>
+          <p class="deal-card__desc">Großes Luftkissen, maximaler Komfort – viele Größen verfügbar</p>
+          <div class="deal-card__pricing">
+            <span class="price--old">149 €</span>
+            <span class="price--new">89 €</span>
+            <span class="discount-badge">–40%</span>
+          </div>
+          <a href="#" class="btn btn--card">Zum Angebot →</a>
+        </div>
+      </article>
+
+      <article class="deal-card reveal" data-category="gaming" style="--delay:0.5s">
+        <div class="deal-card__badge deal-card__badge--hot">Hot</div>
+        <div class="deal-card__image">
+          <span class="deal-card__emoji">🖥️</span>
+        </div>
+        <div class="deal-card__body">
+          <div class="deal-card__tag">Gaming</div>
+          <h3 class="deal-card__title">LG OLED 4K 55"</h3>
+          <p class="deal-card__desc">OLED evo, 120Hz, HDMI 2.1, perfekter Gaming-Monitor</p>
+          <div class="deal-card__pricing">
+            <span class="price--old">1.799 €</span>
+            <span class="price--new">1.099 €</span>
+            <span class="discount-badge">–39%</span>
+          </div>
+          <a href="#" class="btn btn--card">Zum Angebot →</a>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="deals-more reveal">
+      <a href="#" class="btn btn--ghost">Alle Deals anzeigen</a>
+    </div>
+  </section>
+
+  <!-- Marquee Banner -->
+  <div class="marquee-banner">
+    <div class="marquee-track">
+      <span>🔥 Deal des Tages</span>
+      <span>·</span>
+      <span>💻 Tech bis –60%</span>
+      <span>·</span>
+      <span>✈️ Reisen bis –40%</span>
+      <span>·</span>
+      <span>🎮 Gaming Specials</span>
+      <span>·</span>
+      <span>👗 Mode &amp; Lifestyle</span>
+      <span>·</span>
+      <span>🍕 Food Rabatte</span>
+      <span>·</span>
+      <span>🔥 Deal des Tages</span>
+      <span>·</span>
+      <span>💻 Tech bis –60%</span>
+      <span>·</span>
+      <span>✈️ Reisen bis –40%</span>
+      <span>·</span>
+      <span>🎮 Gaming Specials</span>
+      <span>·</span>
+      <span>👗 Mode &amp; Lifestyle</span>
+      <span>·</span>
+      <span>🍕 Food Rabatte</span>
+    </div>
+  </div>
+
+  <!-- Why ZetlDealz -->
+  <section class="why-section">
+    <div class="section-header reveal">
+      <div class="section-eyebrow">Warum ZetlDealz?</div>
+      <h2 class="section-title">Dein Vorteil.</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal" style="--delay:0.0s">
+        <div class="why-card__icon">⚡</div>
+        <h3>Blitzschnell</h3>
+        <p>Neue Deals erscheinen binnen Minuten. Sei der Erste, bevor alles ausverkauft ist.</p>
+      </div>
+      <div class="why-card reveal" style="--delay:0.15s">
+        <div class="why-card__icon">🎯</div>
+        <h3>Kuratiert</h3>
+        <p>Kein Spam. Nur echte Deals, handverlesen von unserem Redaktionsteam.</p>
+      </div>
+      <div class="why-card reveal" style="--delay:0.3s">
+        <div class="why-card__icon">🔔</div>
+        <h3>Benachrichtigungen</h3>
+        <p>Personalisierte Alerts für deine Lieblingskategorien – direkt per E-Mail oder Push.</p>
+      </div>
+      <div class="why-card reveal" style="--delay:0.45s">
+        <div class="why-card__icon">🛡️</div>
+        <h3>Sicher &amp; Transparent</h3>
+        <p>Alle Partner geprüft. Keine versteckten Kosten. Datenschutz nach DSGVO.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter" id="newsletter">
+    <div class="newsletter__inner reveal">
+      <div class="newsletter__glow"></div>
+      <div class="newsletter__content">
+        <div class="section-eyebrow">Kein Deal mehr verpassen</div>
+        <h2 class="newsletter__title">ZetlDealz Newsletter</h2>
+        <p class="newsletter__desc">Täglich die besten Deals direkt in dein Postfach. Kostenlos. Kein Spam. Jederzeit abbestellbar.</p>
+        <form class="newsletter__form" onsubmit="handleNewsletterSubmit(event)">
+          <input type="email" class="newsletter__input" placeholder="deine@email.de" required />
+          <button type="submit" class="btn btn--primary">Abonnieren</button>
+        </form>
+        <p class="newsletter__legal">Mit der Anmeldung stimmst du unserer <a href="#">Datenschutzerklärung</a> zu.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <div class="footer__logo">ZetlDealz</div>
+        <p class="footer__tagline">Die besten Deals.<br />Täglich neu.</p>
+      </div>
+      <div class="footer__links">
+        <div class="footer__col">
+          <h4>Entdecken</h4>
+          <ul>
+            <li><a href="#">Alle Deals</a></li>
+            <li><a href="#">Hot &amp; Trending</a></li>
+            <li><a href="#">Deal des Tages</a></li>
+            <li><a href="#">Kategorien</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Unternehmen</h4>
+          <ul>
+            <li><a href="#">Über uns</a></li>
+            <li><a href="#">Presse</a></li>
+            <li><a href="#">Partner werden</a></li>
+            <li><a href="#">Kontakt</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Rechtliches</h4>
+          <ul>
+            <li><a href="#">Impressum</a></li>
+            <li><a href="#">Datenschutz</a></li>
+            <li><a href="#">AGB</a></li>
+            <li><a href="#">Cookie-Einstellungen</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 ZetlDealz. Alle Rechte vorbehalten. Preise können sich ändern. Alle Angaben ohne Gewähr.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
